@@ -48,6 +48,7 @@ Scope {
                 }
                 spacing: 1
 
+                SystemTray {}
                 Network {}
                 Battery {}
                 Volume {}
