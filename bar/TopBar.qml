@@ -29,6 +29,7 @@ Scope {
                 }
                 spacing: 12
 
+                AppLauncher {}
                 HostIdentity {}
                 Workspaces {}
             }

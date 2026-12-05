@@ -33,12 +33,6 @@ Item {
         spacing: 10
 
         Text {
-            text: '󰣇'
-            color: Colors.mint
-            font: Typography.icons
-        }
-
-        Text {
             text: root.hostname
             color: Colors.mint
             font: Typography.terminalText
