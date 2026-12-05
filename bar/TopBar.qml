@@ -49,6 +49,7 @@ Scope {
                 spacing: 1
 
                 SystemTray {}
+                Bluetooth {}
                 Network {}
                 Battery {}
                 Volume {}
