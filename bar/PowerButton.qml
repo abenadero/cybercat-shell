@@ -12,15 +12,10 @@ Item {
 
     Process {
         id: wlogoutProcess
+
         command: [
-                "wlogout",
-                "-b", "5",
-                "-c", "8",
-                "-B", "260",
-                "-T", "260",
-                "--css", Quickshell.env("HOME") + "/.config/wlogout/style.css"
-            ]
-        running: false
+            Quickshell.env("HOME") + "/.config/wlogout/toggle.sh"
+        ]
     }
 
     Text {
